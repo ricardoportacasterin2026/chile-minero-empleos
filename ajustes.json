@@ -1,0 +1,357 @@
+{
+ "version": 1,
+ "actualizado": "2026-12-30T12:00:00.000Z",
+ "base": 2025,
+ "tablas": {},
+ "feriados": {
+  "mas": [],
+  "menos": []
+ },
+ "leyes": [
+  [
+   "Seguridad en la faena",
+   "DS 132",
+   "Reglamento de Seguridad Minera",
+   "La norma principal de seguridad en las faenas. La fiscaliza Sernageomin.",
+   "https://www.bcn.cl/leychile/navegar?idNorma=221064",
+   [
+    ["Art. 28", "La empresa debe capacitarte en la forma correcta de hacer tu trabajo y dejar registro."],
+    ["Art. 31", "La empresa debe tomar las medidas para proteger tu vida, seas trabajador propio o de un tercero."],
+    ["Art. 32", "Los elementos de protección personal son gratis, certificados y adecuados a tu función. Tú debes usarlos."],
+    ["Art. 38", "Debes cumplir el reglamento y las instrucciones de la faena. No hacerlo puede tener sanción."],
+    ["Art. 39", "Al empezar el turno, revisa tus equipos y tu lugar de trabajo. Si ves una falla, avisa de inmediato."],
+    ["Art. 40", "Prohibido llegar bajo la influencia de alcohol o drogas. Si el supervisor lo pide, el examen es obligatorio, y negarse significa salir de la faena."],
+    ["Art. 42", "Solo conduce quien está autorizado y aprueba el examen psicosensotécnico, el práctico y el teórico. Se repite cada 4 años, y cada año para equipo pesado o transporte de personas."],
+    ["Art. 43", "Si un médico te receta algo que altera tus reflejos, deben relevarte de conducir mientras dure el tratamiento."],
+    ["Art. 75", "Toda faena necesita un plan de emergencia y rescate. Las minas subterráneas deben tener brigada de rescate."],
+    ["Art. 77", "Los accidentes fatales o graves se informan de inmediato a Sernageomin."]
+   ]
+  ],
+  [
+   "Seguridad en la faena",
+   "DS 594",
+   "Condiciones sanitarias en el trabajo",
+   "Agua, baños, protección, ruido, sílice y trabajo en altura geográfica.",
+   "https://www.bcn.cl/leychile/navegar?idNorma=167766",
+   [
+    ["Art. 12", "Todo lugar de trabajo debe tener agua potable."],
+    ["Art. 53", "El empleador entrega gratis los elementos de protección y te enseña a usarlos."],
+    ["Art. 110 b.2", "Deben informarte los riesgos de trabajar en gran altura, como el mal agudo de montaña."],
+    ["Art. 110 b.3", "Antes de subir a trabajar por turnos sobre 3.000 metros te hacen un examen de aptitud. Lo paga la empresa que contrata."],
+    ["Art. 110 b.5", "Si subes de forma esporádica sobre 3.000 metros, te corresponde un examen cada año, pagado por el empleador."],
+    ["Art. 110 b.6", "Los campamentos sobre 3.000 metros deben tener medidas contra la falta de oxígeno, como oxigenación. El oxígeno lo administra personal de salud."],
+    ["Art. 110 b.7", "Una faena sobre 3.000 metros con más de 50 trabajadores debe tener policlínico de día y de noche."]
+   ]
+  ],
+  [
+   "Seguridad en la faena",
+   "DS 44",
+   "Gestión preventiva de riesgos",
+   "Rige desde febrero de 2025 y reemplazó a los decretos 40 y 54.",
+   "https://previsionsocial.gob.cl/wp-content/uploads/2025/01/Decreto-44_27-JUL-2024.pdf",
+   [
+    ["Art. 15", "Antes de empezar, y cada vez que cambie tu trabajo, deben informarte los riesgos y cómo prevenirlos."],
+    ["Art. 18", "Puedes interrumpir tu trabajo y salir si hay un riesgo grave e inminente. Avisa lo antes posible."]
+   ]
+  ],
+  [
+   "Tu trabajo",
+   "Código del Trabajo",
+   "Tus derechos como trabajador",
+   "Contrato, jornada, descansos, contratistas y protección.",
+   "https://www.bcn.cl/leychile/navegar?idNorma=207436",
+   [
+    ["Art. 38", "La Dirección del Trabajo puede autorizar turnos especiales, como el 7x7, con acuerdo de los trabajadores. El permiso dura hasta 3 años y se puede renovar."],
+    ["Art. 67", "Con más de un año de servicio tienes 15 días hábiles de vacaciones pagadas."],
+    ["Art. 183-B", "Si trabajas para un contratista, la empresa principal también responde por tus sueldos y cotizaciones del tiempo que trabajaste en su faena."],
+    ["Art. 183-E", "La empresa principal debe proteger a todos los que trabajan en su faena, sean propios o contratistas."],
+    ["Art. 184", "El empleador debe proteger tu vida y tu salud, e informarte los riesgos."],
+    ["Art. 184 bis", "Puedes parar y salir si hay riesgo grave e inminente. No pueden perjudicarte por eso."],
+    ["Art. 187", "No pueden exigirte un trabajo calificado como superior a tus fuerzas o peligroso para tu salud."],
+    ["Art. 211-H", "A mano, como máximo 25 kilos por carga."],
+    ["Art. 211-J", "El máximo es 20 kilos para mujeres y para menores de 18 años."]
+   ]
+  ],
+  [
+   "Tu trabajo",
+   "Ley 21.561",
+   "Ley de 40 horas",
+   "Baja la jornada semanal por etapas.",
+   "https://www.bcn.cl/leychile/navegar?idLey=21561",
+   [
+    ["Desde abril de 2026", "La jornada ordinaria máxima es de 42 horas a la semana."],
+    ["Desde abril de 2028", "Baja a 40 horas. Los turnos especiales podrán llegar a 42 de promedio, si se compensa la diferencia con días de descanso o dinero."]
+   ]
+  ],
+  [
+   "Tu trabajo",
+   "Ley 21.643",
+   "Ley Karin",
+   "Contra el acoso laboral, el acoso sexual y la violencia en el trabajo.",
+   "https://www.bcn.cl/leychile/navegar?idLey=21643",
+   [
+    ["Código del Trabajo, art. 2", "El acoso laboral puede ser una sola vez o repetido."],
+    ["Código del Trabajo, art. 211-A", "El empleador debe prevenir, investigar y sancionar, y tener un protocolo a tu disposición."]
+   ]
+  ],
+  [
+   "Tu trabajo",
+   "Ley 16.744",
+   "Seguro de accidentes del trabajo",
+   "La ley de las mutuales. Cubre accidentes, trayecto y enfermedades profesionales.",
+   "https://www.bcn.cl/leychile/navegar?idNorma=28650",
+   [
+    ["Art. 5", "También es accidente del trabajo el que ocurre en el trayecto directo entre tu casa y el trabajo."],
+    ["Art. 7", "Enfermedad profesional es la causada directamente por tu trabajo, como la silicosis."],
+    ["Art. 29", "La atención es gratis hasta que te recuperes: médico, hospital, remedios, prótesis, rehabilitación y traslados."],
+    ["Art. 71", "Si te enfermas por un agente de la faena, deben trasladarte donde no estés expuesto. El tiempo de tus controles cuenta como trabajado."],
+    ["Art. 76", "La empresa debe denunciar de inmediato el accidente. Si no lo hace, puedes denunciarlo tú, tu familia, el médico o el comité paritario."],
+    ["Art. 77 bis", "Si te rechazan una licencia por ser o no ser de origen laboral, el otro sistema de salud debe atenderte igual mientras se resuelve."]
+   ]
+  ],
+  [
+   "Propiedad de las minas",
+   "Constitución",
+   "Artículo 19, número 24",
+   "De quién son las minas en Chile.",
+   "https://www.bcn.cl/leychile/navegar?idNorma=242302",
+   [
+    ["Art. 19 N° 24", "El Estado es dueño de todas las minas, aunque el terreno sea de otra persona. Las concesiones para explorar o explotar las otorga un juez."]
+   ]
+  ],
+  [
+   "Propiedad de las minas",
+   "Código de Minería",
+   "Ley 18.248",
+   "Cómo se busca mineral y cómo se pide una concesión.",
+   "https://www.bcn.cl/leychile/navegar?idNorma=29668",
+   [
+    ["Art. 7", "El litio, el petróleo y el gas no se pueden pedir en concesión minera."],
+    ["Arts. 14 y 15", "Cualquiera puede buscar minerales en terrenos abiertos y sin cultivar, salvo dentro de una concesión ajena. En los demás terrenos se necesita permiso escrito."],
+    ["Art. 112", "La concesión de exploración dura 4 años y se puede prorrogar una vez, por hasta 4 años más."],
+    ["Art. 116", "Quien tiene la pertenencia es el único que puede explotarla, y es dueño de lo que extrae."],
+    ["Arts. 142 y 142 bis", "La concesión se mantiene pagando una patente cada año. Hay valores rebajados para pequeños mineros y mineros artesanales."]
+   ]
+  ],
+  [
+   "Propiedad de las minas",
+   "Ley 18.097",
+   "Ley Orgánica de Concesiones Mineras",
+   "Define qué minerales se pueden concesionar y qué derechos da la concesión.",
+   "https://www.bcn.cl/leychile/navegar?idLey=18097",
+   []
+  ],
+  [
+   "Propiedad de las minas",
+   "Ley 21.853",
+   "Cambios a las patentes mineras",
+   "Publicada el 5 de noviembre de 2026. Modifica el Código de Minería.",
+   "https://www.bcn.cl/leychile/navegar?idLey=21853",
+   [
+    ["Patente general", "0,4 UTM al año por hectárea en las concesiones de explotación."],
+    ["Patente rebajada", "0,1 UTM por hectárea si hay un proyecto en marcha, permisos en trámite o información geológica entregada."],
+    ["Patente de 2026", "El plazo para pagarla se alargó hasta el 28 de febrero de 2027."],
+    ["Pequeña minería", "El reconocimiento para pagar la patente especial ahora dura 5 períodos, en vez de 2."]
+   ]
+  ],
+  [
+   "Cierre, relaves e impuestos",
+   "Ley 20.551",
+   "Cierre de faenas mineras",
+   "Obliga a planificar el cierre desde el comienzo.",
+   "https://www.bcn.cl/leychile/navegar?idNorma=1032158",
+   [
+    ["Art. 2", "El plan de cierre debe dejar el lugar estable y proteger a las personas y el medio ambiente. Se ejecuta antes de terminar la operación."]
+   ]
+  ],
+  [
+   "Cierre, relaves e impuestos",
+   "DS 248",
+   "Depósitos de relaves",
+   "Reglas para diseñar, construir, operar y cerrar relaves.",
+   "https://www.bcn.cl/leychile/navegar?idNorma=259901",
+   []
+  ],
+  [
+   "Cierre, relaves e impuestos",
+   "Ley 21.591",
+   "Royalty minero",
+   "El impuesto específico a la minería. Rige desde enero de 2024.",
+   "https://www.bcn.cl/leychile/navegar?idLey=21591",
+   [
+    ["Art. 2", "1% sobre las ventas de cobre de quienes venden más de 50.000 toneladas de cobre fino al año."],
+    ["Art. 3", "Además, esos grandes productores pagan entre 8% y 26% según su margen."],
+    ["Art. 4", "Quienes venden hasta 12.000 toneladas al año están exentos de la parte que va según el margen."]
+   ]
+  ]
+ ],
+ "cambios": [
+  "<b>Seguridad minera:</b> hay una reforma del DS 132 en trámite. A diciembre de 2026 no figura publicada, así que sigue vigente el texto de siempre.",
+  "<b>Relaves:</b> el decreto que reemplazaría al DS 248 fue retirado. Se prepara otra propuesta.",
+  "<b>Jornada:</b> el próximo cambio es en abril de 2028, a 40 horas."
+ ],
+ "mutuales": [
+  [
+   "ACHS",
+   "Asociación Chilena de Seguridad",
+   "Ambulancia y urgencias",
+   "1404",
+   "También 800 800 1404. Consultas: 600 600 2247.",
+   "https://www.achs.cl"
+  ],
+  [
+   "Mutual de Seguridad",
+   "De la Cámara Chilena de la Construcción",
+   "Rescate, las 24 horas",
+   "1407",
+   "Consultas: 600 2000 555.",
+   "https://www.mutual.cl"
+  ],
+  [
+   "IST",
+   "Instituto de Seguridad del Trabajo",
+   "Urgencias médicas",
+   "800 204 000",
+   "Central: 32 226 2000.",
+   "https://ist.cl"
+  ],
+  [
+   "ISL",
+   "Instituto de Seguridad Laboral, del Estado",
+   "Orientación, en horario de oficina",
+   "600 586 9090",
+   "No es línea de urgencia. Cubre a quienes no están en una mutual.",
+   "https://www.isl.gob.cl"
+  ]
+ ],
+ "ayuda": [
+  ["p", "Las mutuales administran el seguro de accidentes del trabajo. Lo paga tu empleador y te cubre desde el primer día. Pregunta en tu empresa a cuál está afiliada."],
+  [
+   "m"
+  ],
+  ["h", "Si tienes un accidente"],
+  [
+   "o",
+   [
+    "Avisa de inmediato a tu supervisor, aunque parezca leve.",
+    "Pide atención en la mutual de tu empresa. En un riesgo vital, ve al centro de salud más cercano.",
+    "Pide que la empresa haga la denuncia, llamada <b>DIAT</b>. Tiene 24 horas desde que se entera.",
+    "Si la empresa no la hace, puedes hacerla tú, un familiar, el médico o el comité paritario.",
+    "Guarda copia de todo: denuncia, licencias y nombres de testigos."
+   ]
+  ],
+  ["h", "Si fue camino al trabajo"],
+  ["p", "También está cubierto si ibas en el trayecto directo entre tu casa y la faena, de ida o de vuelta. Junta pruebas: parte de Carabineros, testigos o el registro de atención de urgencia."],
+  ["h", "Qué te cubre"],
+  [
+   "l",
+   [
+    "Atención médica, hospital y remedios, sin costo.",
+    "Rehabilitación, prótesis y traslados.",
+    "Un subsidio mientras no puedas trabajar.",
+    "Indemnización o pensión si queda una incapacidad."
+   ]
+  ],
+  ["h", "Si no estás de acuerdo"],
+  ["p", "Puedes reclamar gratis ante la Superintendencia de Seguridad Social."],
+  [
+   "e",
+   [
+    ["https://www.suseso.cl", "Ir a SUSESO"]
+   ]
+  ]
+ ],
+ "examenes": [
+  ["p", "Para entrar a una faena te piden exámenes según tu cargo y la altura. Confirma siempre la lista con la empresa o el centro médico."],
+  ["h", "Los exámenes más comunes"],
+  [
+   "d",
+   [
+    ["Altura geográfica, sobre 3.000 metros", "Presión, pulso, peso y talla, electrocardiograma, radiografía de tórax, sangre (hemoglobina, glicemia, creatinina, colesterol), encuesta de altura y evaluación médica."],
+    ["Altura extrema, sobre 5.500 metros", "Lo mismo, más una prueba de esfuerzo."],
+    ["Altura física, sobre 1,8 metros", "Consulta médica con pruebas de equilibrio, visión, electrocardiograma y sangre. Para andamios, postes o escaleras."],
+    ["Psicosensotécnico", "Visión, audición, reflejos y entrevista psicológica. Para conducir u operar equipos."],
+    ["Sílice", "Radiografía de tórax y encuesta de síntomas respiratorios."],
+    ["Ruido", "Audiometría."],
+    ["Alcohol y drogas", "Te lo pueden pedir al ingresar y durante el turno."]
+   ]
+  ],
+  ["h", "Cómo prepararte"],
+  [
+   "d",
+   [
+    ["Semanas antes", "Si tienes presión alta, diabetes o apnea del sueño, ponte al día con tu médico. Pide un informe de tu tratamiento."],
+    ["12 horas antes", "Evita el ruido fuerte y la música con audífonos si te harán audiometría."],
+    ["La noche anterior", "Duerme bien y no tomes alcohol. Come liviano: el examen de sangre pide entre 8 y 12 horas de ayuno."],
+    ["Ese día", "Toma tus remedios de siempre, solo con agua. No los suspendas por el ayuno."],
+    ["Antes de la espirometría", "No fumes al menos 1 hora antes ni hagas ejercicio fuerte 30 minutos antes. Si usas inhalador, pregunta al centro si debes esperar."],
+    ["La hora", "Llega 15 minutos antes. Puede tomar entre 4 y 6 horas."]
+   ]
+  ],
+  ["h", "Qué llevar"],
+  [
+   "l",
+   [
+    "Cédula de identidad o pasaporte.",
+    "Lentes ópticos o audífonos, si usas.",
+    "Nombre y dosis de los remedios que tomas.",
+    "Tu examen preventivo del adulto (EMPA), si vas a altura.",
+    "Si tienes diabetes: informe médico y hemoglobina glicosilada de menos de un mes."
+   ]
+  ],
+  ["h", "Lo que puede impedirte subir a altura"],
+  ["p", "Muchas de estas causas son temporales: se revisa de nuevo cuando estén tratadas."],
+  [
+   "l",
+   [
+    "Presión alta sin tratamiento o descompensada. Sobre 139/89 te derivan a estudio.",
+    "Diabetes sin control, o hemoglobina glicosilada de 7% o más.",
+    "Índice de masa corporal sobre 35.",
+    "Triglicéridos sobre 500 sin tratamiento.",
+    "Anemia: hemoglobina bajo 12 en hombres o bajo 11 en mujeres.",
+    "Hemoglobina muy alta: sobre 18,5 en hombres o 17,5 en mujeres.",
+    "Apnea del sueño sin tratamiento.",
+    "Epilepsia con crisis en el último año.",
+    "Insuficiencia cardíaca y otras enfermedades del corazón o del pulmón.",
+    "Embarazo: no se debe subir a 3.000 metros."
+   ]
+  ],
+  ["n", "Es un resumen: la guía oficial tiene 33 causas y el médico decide cada caso. No escondas una enfermedad ni un remedio. En altura puede costarte la vida."],
+  ["h", "Cuánto dura el examen de altura"],
+  [
+   "d",
+   [
+    ["Antes de entrar", "1 año como máximo."],
+    ["Ya contratado, menor de 40 años", "Hasta 3 años."],
+    ["De 40 a 54 años", "Hasta 2 años."],
+    ["Desde los 55 años", "Hasta 1 año."]
+   ]
+  ],
+  ["h", "Tus derechos"],
+  [
+   "l",
+   [
+    "El examen de altura para ingresar lo paga la empresa que contrata. Desconfía si una oferta te pide dinero para darte el trabajo.",
+    "Deben entregarte una copia completa de tus resultados. La empresa recibe solo el informe final, salvo que tú autorices más.",
+    "El examen hecho en un centro autorizado sirve para otras faenas mientras esté vigente, aunque cada empresa puede elegir su centro."
+   ]
+  ],
+  ["h", "Cuando subas"],
+  [
+   "l",
+   [
+    "El mal de altura suele aparecer en las primeras 24 horas: dolor de cabeza, náuseas, poco apetito, cansancio y mal dormir.",
+    "Avisa y ve al policlínico si lo sientes. No esperes a que pase solo.",
+    "Confusión, mucha dificultad para respirar o tos con espuma son una emergencia.",
+    "En los campamentos sobre 3.000 metros, el policlínico controla tu llegada y te sigue a las 24 y 48 horas."
+   ]
+  ],
+  [
+   "e",
+   [
+    ["https://www.isl.gob.cl/wp-content/uploads/2024/10/guia_hipobaria_altitud.pdf", "Guía oficial de trabajo en altura"],
+    ["https://www.achs.cl/docs/librariesprovider2/empresa/producto-y-servicios/articulos-productos-y-servicio/sel/requisitos-para-la-atencion.pdf", "Recomendaciones de la ACHS"]
+   ]
+  ]
+ ]
+}
