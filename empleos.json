@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-30T20:46:45.650Z",
+ "actualizado": "2026-12-30T20:51:12.274Z",
  "cadaDias": 15,
  "fuentes": [
   {
@@ -23,17 +23,18 @@
    "k": "ceim",
    "n": "Conecta CEIM",
    "w": "https://conecta.ceim.cl/",
-   "ok": true,
-   "leidos": 25,
-   "vigentes": 5
+   "ok": false,
+   "leidos": 0,
+   "vigentes": 5,
+   "error": "http 403"
   }
  ],
  "descartadas": {
   "vencidas": 8,
-  "sinVigencia": 21,
+  "sinVigencia": 20,
   "repetidas": 0,
-  "cerradas": 14,
-  "fuera": 40
+  "cerradas": 0,
+  "fuera": 35
  },
  "ofertas": [
   {
