@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-30T20:51:12.274Z",
+ "actualizado": "2027-01-01T09:04:51.341Z",
  "cadaDias": 15,
  "fuentes": [
   {
@@ -8,16 +8,16 @@
    "n": "Codelco",
    "w": "https://empleos.codelco.cl/search",
    "ok": true,
-   "leidos": 16,
-   "vigentes": 14
+   "leidos": 14,
+   "vigentes": 12
   },
   {
    "k": "finning",
    "n": "Finning",
    "w": "https://empleos.finning.com/jobs",
    "ok": true,
-   "leidos": 97,
-   "vigentes": 36
+   "leidos": 79,
+   "vigentes": 27
   },
   {
    "k": "ceim",
@@ -25,18 +25,126 @@
    "w": "https://conecta.ceim.cl/",
    "ok": false,
    "leidos": 0,
-   "vigentes": 5,
+   "vigentes": 0,
    "error": "http 403"
   }
  ],
  "descartadas": {
-  "vencidas": 8,
-  "sinVigencia": 20,
+  "vencidas": 13,
+  "sinVigencia": 21,
   "repetidas": 0,
   "cerradas": 0,
-  "fuera": 35
+  "fuera": 25
  },
  "ofertas": [
+  {
+   "id": "codelco-1461985200",
+   "c": "Director Cartera Proyectos SIB",
+   "e": "Codelco",
+   "u": "División El Teniente",
+   "r": "O'Higgins",
+   "t": "Lunes a jueves",
+   "x": "6",
+   "xa": 10,
+   "q": "Titulado/a de carrera de Ingeniería Civil en cualquiera de sus Especialidades. A lo menos 10 años de experiencia en proyectos mineros, ingeniería, construcción, control de proyectos, contratos o gestión de… A lo menos 5 años de experiencia comprobable liderando equipos multidisciplinarios en cargos tales como: Director de proyecto,…",
+   "p": "2026-12-31",
+   "v": "2027-01-06",
+   "l": "https://empleos.codelco.cl/job/Cooperativa-Bernardo-O&apos;Higgins-Director-Cartera-Proyectos-SIB-6ta_-2820000/1461985200/",
+   "f": "codelco",
+   "s": [
+    "pro"
+   ]
+  },
+  {
+   "id": "codelco-1462057300",
+   "c": "Director de Vulnerabilidades y Emergencias",
+   "e": "Codelco",
+   "u": "División El Teniente",
+   "r": "O'Higgins",
+   "t": "Lunes a jueves",
+   "x": "6",
+   "xa": 8,
+   "q": "Título profesional de Ingeniero/a Civil (preferentemente Minas, Industrial, Mecánico, Eléctrico o equivalente). Contar con al menos 8 años de experiencia laboral en minería, industria o infraestructura crítica. Contar con al menos 5 años de experiencia en gestión y liderazgo de equipos técnicos y jefaturas.",
+   "p": "2026-12-31",
+   "v": "2027-01-07",
+   "l": "https://empleos.codelco.cl/job/Cooperativa-Bernardo-O&apos;Higgins-Director-de-Vulnerabilidades-y-Emergencias-6ta_-28200000/1462057300/",
+   "f": "codelco",
+   "s": [
+    "pro"
+   ]
+  },
+  {
+   "id": "codelco-1462051100",
+   "c": "Director/a Control Cartera de Proyectos",
+   "e": "Codelco",
+   "u": "Casa Matriz, Santiago.",
+   "r": "Metropolitana",
+   "t": "Lunes a viernes",
+   "x": "6",
+   "xa": 15,
+   "q": "Título profesional de Ingeniería Civil en Minas, Obras Civiles, Mecánica, Eléctrica, Industrial u otra especialidad afín a… Contar con minimo 15 años de experiencia profesional en gestión, construcción, ejecución y/o control de proyectos de inversión… Contar con experiencia directa, comprobable y sustantiva en terreno durante construcción, ejecución o puesta en marcha.",
+   "p": "2026-12-31",
+   "v": "2027-01-07",
+   "l": "https://empleos.codelco.cl/job/Posada-Lilen-Directora-Control-Cartera-de-Proyectos-Reg_-8320000/1462051100/",
+   "f": "codelco",
+   "s": [
+    "pro"
+   ]
+  },
+  {
+   "id": "codelco-1462042200",
+   "c": "Ingeniero/a Especialista",
+   "e": "Codelco",
+   "u": "División El Teniente",
+   "r": "O'Higgins",
+   "t": "Lunes a jueves",
+   "x": "3",
+   "xa": 5,
+   "q": "Tener título profesional de Ingeniería Civil Industrial o Ingenieria Comercial. Tener al menos 5 años de experiencia laboral profesional. Tener al menos 3 años de experiencia liderando procesos operacionales en áreas de administración de personas, remuneraciones,…",
+   "p": "2026-12-31",
+   "v": "2027-01-07",
+   "l": "https://empleos.codelco.cl/job/Cooperativa-Bernardo-O&apos;Higgins-Ingenieroa-Especialista-6ta_-2820000/1462042200/",
+   "f": "codelco",
+   "s": [
+    "pro"
+   ]
+  },
+  {
+   "id": "codelco-1462062700",
+   "c": "Jefe de Unidad Incendios y Emergencias",
+   "e": "Codelco",
+   "u": "División El Teniente",
+   "r": "O'Higgins",
+   "t": "Lunes a jueves",
+   "x": "6",
+   "xa": 8,
+   "q": "Título de Ingenieria en prevención de riesgos, Ingenieria Civil y/o de las Ingenierías Civiles en: minas, metalurgia,… Contar con certificación Sernageomin (A o B). Al menos 8 años con experiencia en gran minería.",
+   "p": "2026-12-31",
+   "v": "2027-01-07",
+   "l": "https://empleos.codelco.cl/job/Cooperativa-Bernardo-O&apos;Higgins-Jefe-de-Unidad-Incendios-y-Emergencias-6ta_-2820000/1462062700/",
+   "f": "codelco",
+   "s": [
+    "sup"
+   ]
+  },
+  {
+   "id": "codelco-1462039000",
+   "c": "Jefe/a Proyecto Construcción",
+   "e": "Codelco",
+   "u": "División El Teniente",
+   "r": "O'Higgins",
+   "t": "Lunes a jueves",
+   "x": "6",
+   "xa": 8,
+   "q": "Tener título de Ingeniería Civil en minas o Ingeniería Civil en Obras Civiles o Ingeniería Civil Industrial. Contar con al menos 8 años de experiencia profesional. Contar con al menos 5 años de experiencia en proyectos/obras de construcción en minería subterránea.",
+   "p": "2026-12-31",
+   "v": "2027-01-07",
+   "l": "https://empleos.codelco.cl/job/Cooperativa-Bernardo-O&apos;Higgins-Jefea-Proyecto-Construcci%C3%B3n-6ta_-2820000/1462039000/",
+   "f": "codelco",
+   "s": [
+    "sup"
+   ]
+  },
   {
    "id": "codelco-1461822500",
    "c": "Abogado/a",
@@ -72,24 +180,6 @@
    "s": [
     "pre",
     "pro"
-   ]
-  },
-  {
-   "id": "codelco-1446713600",
-   "c": "Convocatoria Operadoras/es Mina Rajo - Ministro Hales",
-   "e": "Codelco",
-   "u": "División Ministro Hales",
-   "r": "Antofagasta",
-   "t": "7x5",
-   "x": "3",
-   "xa": 5,
-   "q": "Titulado/a desde enseñanza media. Al menos 5 años de experiencia en la operación de Camiones de Extracción (CAEX) a rajo abierto con capacidad de carga nominal… Licencia de conducir clase B y D vigentes con al menos 3 años de antigüedad.",
-   "p": "2026-12-30",
-   "v": "2026-12-31",
-   "l": "https://empleos.codelco.cl/job/Posada-Lilen-Convocatoria-Operadorases-Mina-Rajo-Ministro-Hales-2da_-2100000/1446713600/",
-   "f": "codelco",
-   "s": [
-    "maq"
    ]
   },
   {
@@ -310,60 +400,6 @@
    ]
   },
   {
-   "id": "codelco-1434327000",
-   "c": "Convocatoria Operadoras/es Mina Rajo - Plazo Fijo - Radomiro Tomic",
-   "e": "Codelco",
-   "u": "División Radomiro Tomic",
-   "r": "Antofagasta",
-   "t": "7x7",
-   "x": "3",
-   "xa": 3,
-   "q": "Titulado/a de al menos Enseñanza media completa. Al menos 3 años de experiencia en la operación de camiones de extracción CAEX 930 Komatsu. Licencia de conducir clase B, vigente, con al menos 5 años de antigüedad.",
-   "p": "2026-12-24",
-   "v": "2026-12-31",
-   "l": "https://empleos.codelco.cl/job/Posada-Lilen-Convocatoria-Operadorases-Mina-Rajo-Plazo-Fijo-Radomiro-Tomic-2da_-2100000/1434327000/",
-   "f": "codelco",
-   "s": [
-    "maq"
-   ]
-  },
-  {
-   "id": "codelco-1461197500",
-   "c": "Ingeniero/a Mantenimiento",
-   "e": "Codelco",
-   "u": "División Radomiro Tomic",
-   "r": "Antofagasta",
-   "t": "7x7",
-   "x": "3",
-   "xa": 5,
-   "q": "Profesional titulado(a) en Ingeniería Civil Mecánica, Eléctrica, Industrial o afín. Mínimo 5 años en mantenimiento minero con experiencia en equipos semi móviles: palas eléctricas, perforadoras, cargadores… Experiencia comprobable en modelo internalizado de mantenimiento.",
-   "p": "2026-12-24",
-   "v": "2026-12-31",
-   "l": "https://empleos.codelco.cl/job/Posada-Lilen-Ingenieroa-Mantenimiento-2da_-1240000/1461197500/",
-   "f": "codelco",
-   "s": [
-    "pro"
-   ]
-  },
-  {
-   "id": "finning-696718",
-   "c": "Supervisor(a) de Taller",
-   "e": "Finning Chile",
-   "u": "Contrato Proyecto Cosayach Iquique",
-   "r": "Tarapacá",
-   "t": "",
-   "x": "3",
-   "xa": 4,
-   "q": "Técnico de Nivel superior en Mecánica, Electromecánica, Mantenimiento Industrial, Maquinaria pesada, Automatización o carreras… Deseable Ingeniero en Ejecución en Mecánica. Experiencia deseada de 4 años liderando equipos técnicos y mecánicos, en talleres o faenas industriales.",
-   "p": "2026-12-24",
-   "v": "2026-12-31",
-   "l": "https://empleos.finning.com/jobs/696718-supervisor-a-de-taller",
-   "f": "finning",
-   "s": [
-    "sup"
-   ]
-  },
-  {
    "id": "finning-725572",
    "c": "Ingeniero(a) de Confiabilidad",
    "e": "Finning Chile",
@@ -379,25 +415,6 @@
    "f": "finning",
    "s": [
     "pro"
-   ]
-  },
-  {
-   "id": "codelco-1460932800",
-   "c": "Jefe/a de Seguridad y Salud Ocupacional",
-   "e": "Codelco",
-   "u": "División El Teniente",
-   "r": "O'Higgins",
-   "t": "Lunes a jueves",
-   "x": "6",
-   "xa": 8,
-   "q": "Profesional universitario titulado/a de Ingeniería Civil en cualquier especialidad o profesional afín al cargo. Contar con al menos 8 años de experiencia laboral profesional. Contar con al menos 3 años de experiencia en materias de Seguridad y Salud Ocupacional.",
-   "p": "2026-12-23",
-   "v": "2026-12-30",
-   "l": "https://empleos.codelco.cl/job/Cooperativa-Bernardo-O&apos;Higgins-Jefea-de-Seguridad-y-Salud-Ocupacional-6ta_-2820000/1460932800/",
-   "f": "codelco",
-   "s": [
-    "sup",
-    "pre"
    ]
   },
   {
@@ -478,42 +495,6 @@
    ]
   },
   {
-   "id": "finning-756881",
-   "c": "Encargado(a) de Administración Contrato",
-   "e": "Finning Chile",
-   "u": "Contrato Radomiro Tomic",
-   "r": "Antofagasta",
-   "t": "",
-   "x": "1",
-   "xa": 2,
-   "q": "Profesional con título habilitante compatible con la función a realizar. Formación en administración de empresas o afines. Experiencia mínima de 2 años en la supervisión de áreas administrativas de empresas de servicios o proyectos del negocio minero. Experiencia en administración en el sector minero.",
-   "p": "2026-12-21",
-   "v": "2026-12-31",
-   "l": "https://empleos.finning.com/jobs/756881-encargado-a-de-administracion-contrato",
-   "f": "finning",
-   "s": [
-    "pro"
-   ]
-  },
-  {
-   "id": "finning-750441",
-   "c": "Especialista Control de Contaminantes",
-   "e": "Finning Chile",
-   "u": "Contrato El Abra",
-   "r": "Antofagasta",
-   "t": "",
-   "x": "1",
-   "xa": 2,
-   "q": "Educación Mínima Formal: Profesional Universitario o técnico de nivel superior, del área de mecánica, con al menos 2 años de… Conocimientos Específicos: Manejo avanzado de herramientas computacionales tales como TAM-VIMS-ET-FPO-MINESTAR-DATAVIEW, y en… Dominio del idioma inglés técnico escrito.",
-   "p": "2026-12-21",
-   "v": "2026-12-31",
-   "l": "https://empleos.finning.com/jobs/750441-especialista-control-de-contaminantes",
-   "f": "finning",
-   "s": [
-    "pro"
-   ]
-  },
-  {
    "id": "finning-760512",
    "c": "Especialista Relaciones Institucionales",
    "e": "Finning Chile",
@@ -529,42 +510,6 @@
    "f": "finning",
    "s": [
     "pro"
-   ]
-  },
-  {
-   "id": "finning-745789",
-   "c": "Jefe(a) de Planificación",
-   "e": "Finning Chile",
-   "u": "Contrato Candelaria",
-   "r": "Atacama",
-   "t": "",
-   "x": "3",
-   "xa": 5,
-   "q": "Formación. Ingeniero Civil / Ejecución (Mecánica, Industrial o afín). Experiencia.",
-   "p": "2026-12-18",
-   "v": "2026-12-31",
-   "l": "https://empleos.finning.com/jobs/745789-jefe-a-de-planificacion",
-   "f": "finning",
-   "s": [
-    "sup"
-   ]
-  },
-  {
-   "id": "finning-754096",
-   "c": "Supervisor(a) Monitoreo de Condiciones",
-   "e": "Finning Chile",
-   "u": "Sucursal Santiago",
-   "r": "Metropolitana",
-   "t": "",
-   "x": "6",
-   "xa": 10,
-   "q": "Ingeniero Mecánico, Eléctrico o Electrónico o Técnico. Experiencia mínima previa conocimiento MM&R y Monitoreo de Condiciones de 5 años; Conocimiento y Experiencia Equipos CAT 10 años. Manejo del Inglés nivel medio.",
-   "p": "2026-12-17",
-   "v": "2026-12-31",
-   "l": "https://empleos.finning.com/jobs/754096-supervisor-a-monitoreo-de-condiciones",
-   "f": "finning",
-   "s": [
-    "sup"
    ]
   },
   {
@@ -585,42 +530,6 @@
     "mec",
     "ele",
     "pro"
-   ]
-  },
-  {
-   "id": "codelco-1451453500",
-   "c": "Convocatoria Jefe/a de Turno - Plazo Fijo",
-   "e": "Codelco",
-   "u": "División Chuquicamata",
-   "r": "Antofagasta",
-   "t": "7x7",
-   "x": "1",
-   "xa": 2,
-   "q": "Titulado/a de Ingeniería o Ingeniería de Ejecución en Minas o carrera afín. Al menos 2 años de experiencia en operaciones de mina subterránea. Al menos 1 año de experiencia liderando equipos de trabajo.",
-   "p": "2026-12-16",
-   "v": "2026-12-31",
-   "l": "https://empleos.codelco.cl/job/Posada-Lilen-Convocatoria-Jefea-de-Turno-Plazo-Fijo-2da_-2100000/1451453500/",
-   "f": "codelco",
-   "s": [
-    "sup"
-   ]
-  },
-  {
-   "id": "codelco-1450879800",
-   "c": "Convocatoria Operadoras/es Mina Subterránea Plazo Fijo",
-   "e": "Codelco",
-   "u": "División Chuquicamata",
-   "r": "Antofagasta",
-   "t": "7x7",
-   "x": "1",
-   "xa": 1,
-   "q": "Contar con al menos enseñanza media completa. Poseer al menos 1 año de experiencia en operación de equipos o mantenimiento de equipos mineros. Licencia de conducir clase B vigente.",
-   "p": "2026-12-15",
-   "v": "2026-12-31",
-   "l": "https://empleos.codelco.cl/job/Posada-Lilen-Convocatoria-Operadorases-Mina-Subterr%C3%A1nea-Plazo-Fijo-2da_-2100000/1450879800/",
-   "f": "codelco",
-   "s": [
-    "maq"
    ]
   },
   {
@@ -695,42 +604,6 @@
    "f": "finning",
    "s": [
     "pro"
-   ]
-  },
-  {
-   "id": "codelco-1449529800",
-   "c": "Convocatoria Operadoras/es Mina DGM | Pala Eléctrica, Cargador Frontal o Perforadora Gran Diámetro |",
-   "e": "Codelco",
-   "u": "División Gabriela Mistral",
-   "r": "Antofagasta",
-   "t": "7x7",
-   "x": "6",
-   "xa": 10,
-   "q": "Titulado/a desde enseñanza media. A lo menos 10 años de experiencia laboral en operación de equipos mineros cielo abierto, en alguno de los equipos de carguío… o pala eléctrica Bucyrus 495HR/Cat 7495HR (O símil en dimensiones).",
-   "p": "2026-12-09",
-   "v": "2026-12-31",
-   "l": "https://empleos.codelco.cl/job/Posada-Lilen-Convocatoria-Operadorases-Mina-DGM-Pala-El%C3%A9ctrica%2C-Cargador-Frontal-o-Perforadora-Gran-Di%C3%A1metro-2da_-2100000/1449529800/",
-   "f": "codelco",
-   "s": [
-    "maq"
-   ]
-  },
-  {
-   "id": "codelco-1449527700",
-   "c": "Convocatoria Operadoras/es Mina DGM |Motoniveladora y/o Tractor Oruga | Plazo Fijo",
-   "e": "Codelco",
-   "u": "División Gabriela Mistral",
-   "r": "Antofagasta",
-   "t": "7x7",
-   "x": "3",
-   "xa": 5,
-   "q": "Titulado/a desde enseñanza media. A lo menos 5 años de experiencia laboral en operación de equipos mineros cielo abierto, en operación de equipos mina:… Licencia de conducir clase B y D vigentes.",
-   "p": "2026-12-09",
-   "v": "2026-12-31",
-   "l": "https://empleos.codelco.cl/job/Posada-Lilen-Convocatoria-Operadorases-Mina-DGM-Motoniveladora-yo-Tractor-Oruga-Plazo-Fijo-2da_-2100000/1449527700/",
-   "f": "codelco",
-   "s": [
-    "maq"
    ]
   },
   {
@@ -810,24 +683,6 @@
    ]
   },
   {
-   "id": "finning-728811",
-   "c": "Jefe(a) de Contrato",
-   "e": "Finning Chile",
-   "u": "Contrato Escondida",
-   "r": "Antofagasta",
-   "t": "",
-   "x": "ni",
-   "xa": null,
-   "q": "Título profesional de Ingeniería Civil, Ingeniería en Ejecución o carrera afín. Experiencia liderando contratos, operaciones o servicios en la industria minera. Conocimiento de negocios de mantenimiento de equipos, repuestos y servicios mineros.",
-   "p": "2026-12-02",
-   "v": "2026-12-31",
-   "l": "https://empleos.finning.com/jobs/728811-jefe-a-de-contrato",
-   "f": "finning",
-   "s": [
-    "sup"
-   ]
-  },
-  {
    "id": "finning-750900",
    "c": "Técnico (a) B",
    "e": "Finning Chile",
@@ -848,25 +703,6 @@
    ]
   },
   {
-   "id": "finning-737002",
-   "c": "Asesor(a) Prevención de Riesgos",
-   "e": "Finning Chile",
-   "u": "Contrato Proyecto Cosayach Iquique",
-   "r": "Tarapacá",
-   "t": "7x7",
-   "x": "3",
-   "xa": 5,
-   "q": "Formación mínima: Ingeniería de Ejecución, Ingeniería en Prevención de Riesgos o carrera equivalente. Experiencia requerida: 5 años o más. Experiencia en auditorías o aseguramiento operacional, ISO19011, ISO45001, ISO14001.",
-   "p": "2026-11-19",
-   "v": "2026-12-31",
-   "l": "https://empleos.finning.com/jobs/737002-asesor-a-prevencion-de-riesgos",
-   "f": "finning",
-   "s": [
-    "pre",
-    "pro"
-   ]
-  },
-  {
    "id": "finning-736630",
    "c": "Administrativo(a) de Repuestos",
    "e": "Finning Chile",
@@ -881,25 +717,6 @@
    "l": "https://empleos.finning.com/jobs/736630-administrativo-a-de-repuestos",
    "f": "finning",
    "s": [
-    "pro"
-   ]
-  },
-  {
-   "id": "finning-720307",
-   "c": "Ingeniero(a) en Prevención de Riesgos",
-   "e": "Finning Chile",
-   "u": "Contrato Escondida",
-   "r": "Antofagasta",
-   "t": "4x3",
-   "x": "6",
-   "xa": 6,
-   "q": "Profesional titulado de Ingeniería en Prevención de Riesgos. Experiencia laboral mínima de 6 años en contratos mineros. Sernageomin A o B (excluyente).",
-   "p": "2026-11-11",
-   "v": "2026-12-31",
-   "l": "https://empleos.finning.com/jobs/720307-ingeniero-a-en-prevencion-de-riesgos",
-   "f": "finning",
-   "s": [
-    "pre",
     "pro"
    ]
   },
@@ -923,24 +740,6 @@
    ]
   },
   {
-   "id": "finning-712654",
-   "c": "Supervisor(a) de Turno",
-   "e": "Finning Chile",
-   "u": "Centro de Servicio Antofagasta (CSAN)",
-   "r": "Antofagasta",
-   "t": "7x7",
-   "x": "6",
-   "xa": 10,
-   "q": "Formación como Ingeniero de Ejecución Mecánico o Eléctrico (Electrónico), con 5 años de experiencia en equipos mineros… Técnico Universitario con 10 años de experiencia en mantenimiento de equipos minero. Conocimiento de procedimientos de reparaciones CAT.",
-   "p": "2026-11-05",
-   "v": "2026-12-31",
-   "l": "https://empleos.finning.com/jobs/712654-supervisor-a-de-turno",
-   "f": "finning",
-   "s": [
-    "sup"
-   ]
-  },
-  {
    "id": "finning-728810",
    "c": "Jefe(a) Operaciones Tecnología Minera",
    "e": "Finning Chile",
@@ -956,96 +755,6 @@
    "f": "finning",
    "s": [
     "sup"
-   ]
-  },
-  {
-   "id": "ceim-calama-3-ayudante-de-plantas-de-tratamiento-de-agua-mineria-",
-   "c": "Ayudante de Plantas de Tratamiento de Agua Minería – Calama",
-   "e": "Almar Water Servicios Latam",
-   "u": "Calama",
-   "r": "Antofagasta",
-   "t": "7x7",
-   "x": "1",
-   "xa": 0.5,
-   "q": "Experiencia: 6 meses de experiencia como ayudante o auxiliar en la operación de plantas de aguas PTAS/PATP en minería. Educación: Enseñanza media completa. Disponibilidad para trabajar turno 7×7.",
-   "p": "2026-10-06",
-   "v": "2026-12-31",
-   "l": "https://conecta.ceim.cl/trabajo/calama-3-ayudante-de-plantas-de-tratamiento-de-agua-mineria-calama/",
-   "f": "ceim",
-   "s": [
-    "ayu"
-   ]
-  },
-  {
-   "id": "ceim-calama-3-operadora-mantenedora-de-plantas-de-tratamiento-de-",
-   "c": "Operador(a) Mantenedor(a) de Plantas de Tratamiento de Agua – Calama",
-   "e": "Almar Water Servicios Latam",
-   "u": "Calama",
-   "r": "Antofagasta",
-   "t": "7x7",
-   "x": "3",
-   "xa": 3,
-   "q": "Experiencia: 3 años en operación y mantenimiento de plantas de tratamiento de agua potable y/o aguas residuales en minería. Educación: Enseñanza media completa. Licencia de conducir clase B vigente (2 años de antigüedad) y Hoja de vida del conductor sin infracciones.",
-   "p": "2026-10-06",
-   "v": "2026-12-31",
-   "l": "https://conecta.ceim.cl/trabajo/calama-3-operadora-mantenedora-de-plantas-de-tratamiento-de-agua-calama/",
-   "f": "ceim",
-   "s": [
-    "pro"
-   ]
-  },
-  {
-   "id": "ceim-antofagasta-3-instructor-mina-caex-turno-7x7-antofagasta-2",
-   "c": "Instructor Mina (CAEX) / Turno 7×7 / Antofagasta",
-   "e": "Teamwork",
-   "u": "Antofagasta",
-   "r": "Antofagasta",
-   "t": "7x7",
-   "x": "1",
-   "xa": 2,
-   "q": "Experiencia de 2 a 3 años como Instructor/a de Operaciones Mina. Experiencia como Instructor/a de Camiones de Extracción, idealmente en Komatsu 930E-5. Formación técnica de nivel avanzado en Mecánica o carrera afín.",
-   "p": "2026-09-11",
-   "v": "2026-12-31",
-   "l": "https://conecta.ceim.cl/trabajo/antofagasta-3-instructor-mina-caex-turno-7x7-antofagasta-2/",
-   "f": "ceim",
-   "s": [
-    "pro"
-   ]
-  },
-  {
-   "id": "ceim-antofagasta-3-instructor-mina-caex-turno-7x7-antofagasta",
-   "c": "Operador/a CAEX Komatsu 930SE 7×7, Rubro Minería, Antofagasta",
-   "e": "TeamWork",
-   "u": "Antofagasta",
-   "r": "Antofagasta",
-   "t": "7x7",
-   "x": "1",
-   "xa": 1,
-   "q": "Enseñanza Media Completa. Experiencia de 1 a 3 años operando equipos mineros Komatsu 930SE, experiencia comprobable. Licencia D vigente.",
-   "p": "2026-09-11",
-   "v": "2026-12-31",
-   "l": "https://conecta.ceim.cl/trabajo/antofagasta-3-instructor-mina-caex-turno-7x7-antofagasta/",
-   "f": "ceim",
-   "s": [
-    "maq"
-   ]
-  },
-  {
-   "id": "ceim-mecanicos-equipos-auxiliares-y-apoyo-turno-7x7-antofagasta",
-   "c": "Mecánicos Equipos Auxiliares y Apoyo Turno 7×7 Antofagasta",
-   "e": "Manpower Chile",
-   "u": "Antofagasta",
-   "r": "Antofagasta",
-   "t": "7x7",
-   "x": "3",
-   "xa": 3,
-   "q": "Título Técnico de Nivel Medio o Superior en Mecánica, Electromecánica o Mecánico Soldador. Experiencia mínima de 3 años en mantenimiento mecánico de equipos auxiliares o equipos de apoyo mina en el rubro minero… Licencia de Conducir Clase B y D vigentes.",
-   "p": "2026-08-31",
-   "v": "2026-12-31",
-   "l": "https://conecta.ceim.cl/trabajo/mecanicos-equipos-auxiliares-y-apoyo-turno-7x7-antofagasta/",
-   "f": "ceim",
-   "s": [
-    "mec"
    ]
   }
  ]
